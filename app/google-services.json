@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545172976472",
+    "project_id": "actividadfinalnain",
+    "storage_bucket": "actividadfinalnain.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545172976472:android:6920d3a749f89badbaeb2d",
+        "android_client_info": {
+          "package_name": "com.example.actividadfinalnain"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7hMPwlf22etdKQtTKRc9TKQUYHP7QtSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
